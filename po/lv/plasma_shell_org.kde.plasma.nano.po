@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-nano package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-nano\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2025-08-22 15:45+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -20,7 +21,7 @@ msgstr ""
 
 #: contents/applet/AppletError.qml:43
 msgid "No error information."
-msgstr "Trūkst kļūdu informācija."
+msgstr "Nav informācijas par kļūdu."
 
 #: contents/applet/CompactApplet.qml:77
 msgid "Open %1"
@@ -36,28 +37,28 @@ msgstr "Izkārtojums:"
 
 #: contents/configuration/ConfigurationContainmentAppearance.qml:100
 msgid "Wallpaper Type:"
-msgstr "Ekrāntapetes veids:"
+msgstr "Fona attēla veids:"
 
 #: contents/configuration/ConfigurationContainmentAppearance.qml:117
 msgid "Get New Plugins…"
-msgstr "Iegūt jaunus spraudņus..."
+msgstr "Iegūt jaunus spraudņus…"
 
 #: contents/configuration/ConfigurationContainmentAppearance.qml:129
 msgid "Layout changes must be applied before other changes can be made"
-msgstr "Izkārtojuma izmaiņas ir jāpielieto pirms ir pielietotas citas izmaiņas"
+msgstr "Izkārtojuma izmaiņas ir jālieto, pirms var veikt citas izmaiņas"
 
 #: contents/configuration/ConfigurationContainmentAppearance.qml:135
 msgid "Apply now"
-msgstr "Pielietot tagad"
+msgstr "Lietot tagad"
 
 #: contents/configuration/ContainmentConfiguration.qml:35
 msgid "Wallpaper"
-msgstr "Tapete"
+msgstr "Fona attēls"
 
 #: contents/configuration/ContainmentConfiguration.qml:86
 msgid "Customize..."
-msgstr "Pielāgot..."
+msgstr "Pielāgot…"
 
 #: contents/explorer/WidgetExplorer.qml:138
 msgid "Widgets"
-msgstr "Logdaļas"
+msgstr "Logrīki"
